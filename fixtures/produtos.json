@@ -1,0 +1,8 @@
+[
+  { "name": "Notebook Pro 15", "description": "Notebook para uso profissional", "categoryId": 2, "price": 4599.9, "stock": 100 },
+  { "name": "Mouse Wireless Ergo", "description": "Mouse sem fio ergonômico", "categoryId": 2, "price": 189.9, "stock": 250 },
+  { "name": "Teclado Mecânico RGB", "description": "Teclado mecânico switch brown", "categoryId": 4, "price": 349.5, "stock": 80 },
+  { "name": "Monitor 27 4K", "description": "Monitor IPS resolução Ultra HD", "categoryId": 2, "price": 1999.0, "stock": 40 },
+  { "name": "Headset Noise Cancelling", "description": "Fone com cancelamento de ruído", "categoryId": 2, "price": 599.0, "stock": 120 },
+  { "name": "Webcam Full HD", "description": "Webcam 1080p para reuniões", "categoryId": 2, "price": 249.9, "stock": 90 }
+]
